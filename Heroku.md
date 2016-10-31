@@ -18,6 +18,9 @@
 
 ![awesome](https://s13.postimg.org/82ghflzfb/deploy_heroku.png)
 
+8. Referencia 
+* [britter](https://github.com/britter/spring-boot-heroku-demo)
+* [Nicatronica](https://www.youtube.com/watch?v=mHrhKri01n8)
 
 ***
 
